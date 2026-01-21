@@ -1,0 +1,18 @@
+body{
+    background-color: rgb(14, 14, 71);
+    color: white;
+}
+
+h1{
+    text-align: center;
+    font-size: 2em;
+}
+
+h2{
+    color: red;
+    font-size: medium;
+}
+
+p{
+    color: yellow;
+}

@@ -1,0 +1,18 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Django for Dummy</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <h1>Django for Dummies</h1>
+
+    <h2>more pages</h2>
+    <a href="{% url 'about' %}">About</a>
+    <a href="{% url 'contact' %}">Contat</a>
+</body>
+</html>
